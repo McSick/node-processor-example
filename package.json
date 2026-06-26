@@ -1,0 +1,22 @@
+{
+  "name": "node-processor-example",
+  "version": "1.0.0",
+  "description": "Node.js + OpenTelemetry demo: global attribute capture via a custom SpanProcessor (no span.setAttribute() sprinkled across the codebase).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --require ./tracing.js server.js",
+    "load": "node ./loadgen.js"
+  },
+  "author": "Honeycomb SE",
+  "license": "ISC",
+  "dependencies": {
+    "@opentelemetry/api": "^1.9.1",
+    "@opentelemetry/auto-instrumentations-node": "^0.77.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.219.0",
+    "@opentelemetry/resources": "^2.8.0",
+    "@opentelemetry/sdk-node": "^0.219.0",
+    "@opentelemetry/sdk-trace-base": "^2.8.0",
+    "@opentelemetry/semantic-conventions": "^1.41.1",
+    "express": "^4.22.2"
+  }
+}
