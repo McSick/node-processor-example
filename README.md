@@ -2,8 +2,7 @@
 
 A tiny Express app that stamps `user.id` (and any other field you choose) onto
 **every** span — auto-instrumented HTTP/DB spans included — **without** sprinkling
-`span.setAttribute()` across your codebase. This is the direct answer to the
-customer's main question.
+`span.setAttribute()` across your codebase. 
 
 ## Run it
 
